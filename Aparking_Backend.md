@@ -1,1 +1,0 @@
-* Manual instalación backend 
