@@ -385,11 +385,18 @@ DATABASES = {
 ```
 ### Uso de Django
 #### 1. **Crear Super Usuario**:
+> Necesitas haber ejecutado antes el `migrate` para poder crear un super usuario
 Crea un super usuario para acceder al panel de administración de Django:
 ```Shell
 python manage.py createsuperuser
 ```
-- Sigue las instrucciones en la terminal para configurar el super usuario.
+> Sigue las instrucciones en la terminal para configurar el super usuario.
+
+Configura el super usuario de la siguiente forma:
+- **Username**: admin
+- **Email address**: déjalo vacío (enter)
+- **Password**: admin
+- **Bypass password**: y
 #### 2. Hacer Migraciones
 ```Shell
 python manage.py makemigrations
@@ -404,6 +411,8 @@ python manage.py migrate
 python manage.py runserver
 ```
    - La ruta por defecto es `http://127.0.0.1:8000/`.
+#### 5. Comprueba que Django se ha configurado correctamente
+Accede a la ruta `http://127.0.0.1:8000/admin` y comprueba que puedes acceder con el super usuario creado anteriormente.
 
 <a name="guia-desinstalacion-backend"><a/>
 ## Guia de Desinstalación
