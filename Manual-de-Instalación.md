@@ -293,8 +293,13 @@ pip install virtualenv
 python -m venv venv
 ```
 ##### 3. Activar el Entorno Virtual:
+Para Windows usa el siguiente comando:
 ```Shell
 .\venv\Scripts\activate
+```
+Para MacOS y Linux usa el siguiente comando:
+```Shell
+source ./venv/bin/activate
 ```
 Cuando quieras desactivar el Entorno Virtual usa el siguiente comando:
 ```Shell
