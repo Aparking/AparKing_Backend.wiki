@@ -62,7 +62,7 @@ curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.7/install.sh | bash
 ```
 Abre el archivo de `.zshrc` (o `bashrc` según tu caso):
 ```Shell
-nano ~/.zshrc
+open ~/.zshrc
 ```
 Comprueba que se han añadido las siguientes líneas:
 ```
@@ -151,7 +151,7 @@ rm -rf $NVM_DIR
 ```
 #### 2. Accede a la configuración de la consola
 ```Shell
-sudo nano ~/.zshrc
+open ~/.zshrc
 ```
 #### 3. Elimina la configuración de la consola
 Elimina el siguiente fragmento de la configuración:
@@ -252,8 +252,32 @@ C:\Program Files\PostgreSQL\16.2\bin
 psql --version
 ```
 ### Instalación de PostgreSQL - `MacOS y Linux`
-> [!TO-DO]
-> TO-DO
+#### 1. Instala Homebrew
+```Shell
+/bin/bash -c "$(curl -fsSL
+https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+```
+#### 2. Instala PostgreSQL con Homebrew
+```Shell
+brew install postgresql@16
+```
+Abre el archivo de `.zshrc` (o `bashrc` según tu caso):
+```Shell
+open ~/.zshrc
+```
+Añade las siguientes líneas:
+```Shell
+# PostgreSQL
+export PATH="/opt/homebrew/opt/postgresql@16/bin:$PATH"
+```
+#### 3. Recarga la configuración del terminal
+```Shell
+source ~/.zshrc
+```
+#### 4. Comprueba la instalación de PostgreSQL 
+```Shell
+psql --version
+```
 ### Configuración del proyecto
 #### 1. Clonar el Proyecto desde GitHub
 ```Shell
