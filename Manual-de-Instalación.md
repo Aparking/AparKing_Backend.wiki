@@ -287,7 +287,7 @@ psql -U postgres
 ```
 #### 2. Crear la Base de Datos
 ```sql
-CREATE DATABASE mi_proyecto_db;
+CREATE DATABASE aparking_db;
 ```
 #### 3. Conéctate a la base de datos
 ```sql
