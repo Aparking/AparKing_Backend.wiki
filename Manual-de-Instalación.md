@@ -98,7 +98,7 @@ npm install -g @angular/cli@17.2.0
 ```
 #### 2. Comprueba que se ha instalado correctamente
 ```Shell
-ng --version
+ng version
 ```
 ### Instalación de Ionic
 #### 1. Instalación de Ionic
@@ -112,9 +112,6 @@ npm install @ionic/pwa-elements
 #### 3. Instalación de dependencias de Capacitor
 ```Shell
 npm install @capacitor/geolocation
-```
-```Shell
-npx cap sync
 ```
 ### Configuración del Proyecto
 #### Clonar el Proyecto desde GitHub
@@ -172,7 +169,7 @@ nvm install 20.11.1
 ```
 #### 2. Desinstalar versión antigua
 ```Shell
-nvm use 20.11.1 && nvm uninstall 20.11.1
+nvm use 20.11.1 && nvm uninstall {versión antigua}
 ```
 ### Desinstalar Angular
 #### 1. Desinstala Angular:
@@ -180,9 +177,6 @@ nvm use 20.11.1 && nvm uninstall 20.11.1
 npm uninstall -g @angular/cli@17.3
 ```
 #### 2. Limpia la cache:
-```Shell
-npm cache clean
-```
 ```Shell
 npm cache verify
 ```
@@ -196,6 +190,7 @@ npm uninstall -g @ionic/cli@7
 ## Recursos de Frontend
 - [Angular](https://youtu.be/JWhRMyyF7nc)
 - Ionic `TO-DO`
+- [Ionic UI Components](https://ionicframework.com/docs/components)
 - Capacitor `TO-DO`
 ---
 # Backend
