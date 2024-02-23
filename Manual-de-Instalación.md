@@ -240,7 +240,7 @@ python --version
 Descarga el archivo de instalación de la `versión 16.2` del siguiente [enlace](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads).
 #### 2. Ejecuta el instalador y completa la instalación. 
 #### 3. Configura las variables de entorno
-1. En el buscador de Windows escribe `Variables de Entorno`.
+1. En el buscador de `Windows` escribe `Variables de Entorno`.
 2. En la parte inferior haz click en `Variables de Entorno`.
 3. En la sección `Variables del Sistema`, busca `Path`y selecciona `Editar`.
 4. Agrega la siguiente ruta:
@@ -278,6 +278,15 @@ source ~/.zshrc
 ```Shell
 psql --version
 ```
+#### 5. Arranca la base de datos
+Si quieres que se arranque al encender el equipo usa el siguiente comando:
+```Shell
+brew services start postgresql@16
+```
+Si sólo quieres que se arranque una vez usa el siguiente comando:
+```Shell
+LC_ALL="C" /opt/homebrew/opt/postgresql@16/bin/postgres -D /opt/homebrew/var/postgresql@16
+```
 ### Configuración del proyecto
 #### 1. Clonar el Proyecto desde GitHub
 ```Shell
@@ -293,11 +302,11 @@ pip install virtualenv
 python -m venv venv
 ```
 ##### 3. Activar el Entorno Virtual:
-Para Windows usa el siguiente comando:
+Para `Windows` usa el siguiente comando:
 ```Shell
 .\venv\Scripts\activate
 ```
-Para MacOS y Linux usa el siguiente comando:
+Para `MacOS y Linux` usa el siguiente comando:
 ```Shell
 source ./venv/bin/activate
 ```
@@ -311,8 +320,13 @@ pip install -r requirements.txt
 ```
 ### Configurar la Base de Datos PostgreSQL
 #### 1. Abre psql
+Para `Windows` ejecuta el siguiente comando:
 ```Shell
 psql -U postgres
+```
+Para `MacOS y Linux` ejecuta el siguiente comando:
+```Shell
+psql -U {tu nombre de usuario del SO} postgres
 ```
 #### 2. Crear la Base de Datos
 ```sql
