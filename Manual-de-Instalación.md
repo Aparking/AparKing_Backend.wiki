@@ -266,7 +266,7 @@ pip install virtualenv
 ```
 ##### 2. Crear un Entorno Virtual:
 ```Shell
-python -m venv miEntornoVirtual
+python -m venv venv
 ```
 ##### 3. Activar el Entorno Virtual:
 ```Shell
