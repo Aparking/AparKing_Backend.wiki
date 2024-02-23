@@ -351,7 +351,7 @@ ALTER ROLE aparking SET timezone TO 'UTC';
 ```
 #### 5. Otorga todos los permisos
 ```sql
-GRANT ALL PRIVILEGES ON DATABASE mi_proyecto_db TO aparking;
+GRANT ALL PRIVILEGES ON DATABASE aparking_db TO aparking;
 ```
 ```sql
 GRANT ALL PRIVILEGES ON ALL TABLES IN SCHEMA public TO aparking;
