@@ -249,7 +249,7 @@ Descarga el archivo de instalación de la `versión 16.2` del siguiente [enlace]
 3. En la sección `Variables del Sistema`, busca `Path`y selecciona `Editar`.
 4. Agrega la siguiente ruta:
 ```Shell
-C:\Program Files\PostgreSQL\16.2\bin
+C:\Program Files\PostgreSQL\16\bin
 ```
 #### 4. Comprueba la instalación de PostgreSQL 
 ```Shell
