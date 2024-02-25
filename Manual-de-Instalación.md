@@ -140,6 +140,12 @@ ionic start {nombre del proyecto} tabs --type=angular --capacitor
 ```Shell
 ionic serve
 ```
+Si estás usando `Windows` y te sale que la ejecución de scripts está deshabilitada sigue los siguientes pasos:
+- Abre el PowerShell (no el cmd)
+- Ejecuta el siguiente comando:
+```Shell
+set-executionpolicy remotesigned
+```
 ### Extensiones de VSCode
 - [Angular Essentials](https://marketplace.visualstudio.com/items?itemName=Gydunhn.angular-essentials)
 - [Angular 17 Snippets](https://marketplace.visualstudio.com/items?itemName=Mikael.Angular-BeastCode)
