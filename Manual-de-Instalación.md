@@ -342,10 +342,17 @@ psql -U {tu nombre de usuario del SO} postgres
 ```sql
 CREATE DATABASE aparking_db;
 ```
+Respuesta: `CREATE DATABASE`
+> Si necesitas borrar la base de datos ejecuta el siguiente comando
+```sql
+DROP DATABASE aparking_db;
+```
+Respuesta: `DROP DATABASE`
 #### 3. Conéctate a la base de datos
 ```sql
 \c aparking_db
 ```
+Respuesta: `Ahora está conectado a la base de datos «aparking_db» con el usuario «{tu nombre de usuario}».`
 #### 4. Crea el usuario para la base de datos
 ```sql
 CREATE USER aparking WITH PASSWORD 'aparking';
@@ -353,28 +360,37 @@ CREATE USER aparking WITH PASSWORD 'aparking';
 ```sql
 ALTER ROLE aparking SET client_encoding TO 'utf8';
 ```
+Respuesta: `ALTER ROLE`
 ```sql
 ALTER ROLE aparking SET default_transaction_isolation TO 'read committed';
 ```
+Respuesta:
+Respuesta: `ALTER ROLE`
 ```sql
 ALTER ROLE aparking SET timezone TO 'UTC';
 ```
+Respuesta: `ALTER ROLE`
 #### 5. Otorga todos los permisos
 ```sql
 ALTER USER aparking WITH SUPERUSER;
 ```
+Respuesta: `ALTER ROLE`
 ```sql
 GRANT ALL PRIVILEGES ON DATABASE aparking_db TO aparking;
 ```
+Respuesta: `GRANT`
 ```sql
 GRANT ALL PRIVILEGES ON ALL TABLES IN SCHEMA public TO aparking;
 ```
+Respuesta: `GRANT`
 ```sql
 GRANT ALL PRIVILEGES ON ALL SEQUENCES IN SCHEMA public TO aparking;
 ```
+Respuesta: `GRANT`
 ```sql
 GRANT ALL PRIVILEGES ON ALL FUNCTIONS IN SCHEMA public TO aparking;
 ```
+Respuesta: `GRANT`
 #### 6. Sal de psql
 ```sql
 \q
@@ -382,6 +398,7 @@ GRANT ALL PRIVILEGES ON ALL FUNCTIONS IN SCHEMA public TO aparking;
 ### Actualizar Configuración de Django
 #### 1. Navega al archivo `local_settings.py` 
 Se encuentra en la carpeta del proyecto Django.
+> Cópialo de local_settings_example.py
 #### 2. Encuentra la sección `DATABASES`
 Actualízala con la información de la base de datos PostgreSQL:
 ```python
