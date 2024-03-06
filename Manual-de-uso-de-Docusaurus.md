@@ -36,4 +36,4 @@ Una vez subidos los documentos, solo quedaría hacer commit siguiendo los están
 Se accede al contenido de esta sección en el proyecto:
 ![image](https://github.com/Aparking/AparKing_Backend/assets/73227047/50683976-426b-4846-9e94-8637fe70f8e5)
 
-Una vez localizados aquí, simplemente sería añadir una sección más a la tabla correspondiente donde se vaya a hacer el reporte de IA, incluyendo nombre, fecha y una descripción junto al link de la conversación (si se tuviese enlance).
+Una vez localizados aquí, simplemente sería añadir una sección más a la tabla correspondiente donde se vaya a hacer el reporte de IA, incluyendo nombre, fecha y una descripción junto al link de la conversación (si se tuviese enlace).
