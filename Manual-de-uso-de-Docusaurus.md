@@ -13,10 +13,10 @@ Para poder utilizar Docusaurus e instalarlo correctamente, primero debemos clona
 * Link al repositorio: [Docusaurus](https://github.com/Aparking/BaseConocimiento)
 
 Una vez clonado, se deberá navegar hacia la ruta ```Docusaurus/classic```, y ejecutar los siguientes comandos abriendo un terminal:
-Para instalar Docusaurus:
+* Para instalar Docusaurus:
 ```npm install```
 
-Para arrancar Docusaurus:
+* Para arrancar Docusaurus:
 ```npm start```
 
 Con esto, deberías poder abrir en local la base del conocimiento.
@@ -34,6 +34,7 @@ Una vez subidos los documentos, solo quedaría hacer commit siguiendo los están
 ### Cómo reportar la IA usada en Markdown
 
 Se accede al contenido de esta sección en el proyecto:
+
 ![image](https://github.com/Aparking/AparKing_Backend/assets/73227047/50683976-426b-4846-9e94-8637fe70f8e5)
 
 Una vez localizados aquí, simplemente sería añadir una sección más a la tabla correspondiente donde se vaya a hacer el reporte de IA, incluyendo nombre, fecha y una descripción junto al link de la conversación (si se tuviese enlace).
